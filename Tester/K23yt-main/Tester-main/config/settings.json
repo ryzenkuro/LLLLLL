@@ -1,0 +1,18 @@
+{
+    "api_endpoint": "https://api.kurooverride.com",
+    "api_version": "v1",
+    "license_cache_days": 1,
+    "offline_grace_hours": 24,
+    "auto_restore_on_exit": true,
+    "notification_enabled": true,
+    "default_optimization_profile": "auto",
+    "restore_point_prefix": "KuroOverride_",
+    "debug_mode": false,
+    "hardware_binding": true,
+    "max_login_attempts": 3,
+    "lockout_duration_minutes": 30,
+    "state_max_age_hours": 48,
+    "restore_point_required_space_mb": 500,
+    "enable_integrity_checks": true,
+    "enable_audit_logging": true
+}
